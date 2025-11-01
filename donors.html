@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Donors - Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Blood Bank</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="donate.html">Donate/Request</a>
+        <a href="donors.html">Donors</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Dhiig-bixiyeyaasha</h1>
+    <div class="controls">
+      <input id="searchDonor" placeholder="Raadi magaca ama nooca dhiigga...">
+      <select id="typeSearch">
+        <option value="">Tirinta nooca dhiigga...</option>
+        <option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option>
+      </select>
+      <button id="countType" class="btn">Tirada</button>
+      <button id="clearSearch" class="btn outline">Clear</button>
+    </div>
+
+    <table id="donorTablePage">
+      <thead><tr><th>Magac</th><th>Da'</th><th>Jinsiga</th><th>Nooca</th><th>Unugyo</th><th>Goob Kaydin</th><th>Xilliga Diiwaangeliyey</th><th>Xilliga uu Dhacayo</th><th>Email</th><th>Fal</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <div style="margin-top:12px">Total registered units: <strong id="totalUnitsDonors">0</strong></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Blood Bank System</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

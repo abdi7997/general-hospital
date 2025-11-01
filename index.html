@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home - Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Blood Bank</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="donate.html">Donate/Request</a>
+        <a href="donors.html">Donors</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container hero">
+    <h1>Ku soo dhawoow Blood Bank System</h1>
+    <p>Nidaam fudud oo lagu diiwaangeliyo dhiig-bixiyeyaasha, lagu maareeyo kaydka dhiigga, laguna codsado unugyo dhiig.</p>
+    <div class="actions">
+      <a class="btn" href="donate.html">Bixi / Codso Dhiig</a>
+      <a class="btn outline" href="donors.html">Eeg Dhiig-bixiyeyaasha</a>
+    </div>
+
+    <section class="stock-sample">
+      <h2>Kaydka Tusaalaha & Wadarta Unugyada</h2>
+      <div class="pills">
+        <div class="pill">Total units: <span id="totalUnitsHome">0</span></div>
+      </div>
+      <div class="stock-grid" id="stockGrid">
+        <!-- Filled by script.js -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Blood Bank System — Waxaa sameeyey adiga 💉</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

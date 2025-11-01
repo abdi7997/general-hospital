@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Blood Bank</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="donate.html">Donate/Request</a>
+        <a href="donors.html">Donors</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Contact / Nala soo xiriir</h1>
+    <p>Haddii aad su'aal qabto ama aad u baahan tahay dhiig, fariin noo soo dir:</p>
+
+    <form id="contactForm" class="contact-form">
+      <input type="text" id="c_name" placeholder="Magacaaga" required>
+      <input type="email" id="c_email" placeholder="Email" required>
+      <textarea id="c_message" rows="5" placeholder="Farriintaada" required></textarea>
+      <div class="row">
+        <button type="submit" class="btn">Dir Fariin</button>
+        <button type="button" id="contactClear" class="btn outline">Nadiifi</button>
+      </div>
+    </form>
+
+    <section>
+      <h3>Fariimaha la diray</h3>
+      <ul id="messagesList"></ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Blood Bank System</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>

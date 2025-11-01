@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="so">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Donate / Request - Blood Bank</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">Blood Bank</a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="donate.html">Donate/Request</a>
+        <a href="donors.html">Donors</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <h1>Bixi ama Codso Dhiig</h1>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Diiwaangeli Dhiig-bixiye</h3>
+        <form id="donorFormPage">
+          <input type="text" id="p_name" placeholder="Magaca buuxa" required>
+          <input type="number" id="p_age" placeholder="Da'da" min="16" max="80" required>
+          <select id="p_blood">
+            <option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option>
+          </select>
+          <input type="email" id="p_email" placeholder="Email (ikhtiyaari)">
+          <input type="text" id="p_storage" placeholder="Goobta kaydinta (dhiigkaydin) - tusaale: Freezer A1">
+          <input type="number" id="p_units" placeholder="Unugyo la bixiyey (units)" min="1" max="10" value="1">
+          <div class="row">
+            <button class="btn" type="submit">Diiwaangeli</button>
+            <button class="btn outline" type="button" id="donorClear">Nadiifi</button>
+          </div>
+          <small>Xilliga la diiwaangeliyey iyo xilliga uu dhacayo (expiry) ayaa si toos ah loo keydin doonaa.</small>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Codso Unugyo Dhiig</h3>
+        <form id="requestFormPage">
+          <input type="text" id="r_patient" placeholder="Magaca bukaanka" required>
+          <select id="r_blood">
+            <option value="A+">A+</option><option value="A-">A-</option><option value="B+">B+</option><option value="B-">B-</option><option value="AB+">AB+</option><option value="AB-">AB-</option><option value="O+">O+</option><option value="O-">O-</option>
+          </select>
+          <input type="number" id="r_units" placeholder="Unugyo la rabo" min="1" max="20" value="1">
+          <div class="row">
+            <button class="btn" type="submit">Codso</button>
+            <button class="btn outline" type="button" id="resetStock">Reset Kayd</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <section>
+      <h3>Kaydka hadda</h3>
+      <div id="stockGridPage" class="stock-grid"></div>
+      <div style="margin-top:12px" class="pills">Wadarta unugyada: <strong id="totalUnitsPage">0</strong></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2025 Blood Bank System</p>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
